@@ -75,7 +75,8 @@ export default function Hero() {
             transition={{ duration: 0.9, delay: 0.6 }}
             className="px-6 py-3 rounded-xl bg-[#14B8A6] text-[#0F172A] font-semibold"
           >
-            Get Started
+            <a href="#Contact">Get Started
+            </a> 
           </motion.button>
 
           {/* Secondary CTA with subtle hover */}
@@ -86,7 +87,8 @@ export default function Hero() {
             transition={{ duration: 0.9, delay: 0.6 }}
             className="px-6 py-3 rounded-xl bg-transparent border border-[#F9FAFB] text-[#F9FAFB] font-medium hover:bg-[#F9FAFB] hover:text-[#0F172A] transition"
           >
-            Learn More
+            <a href="#about">Learn More
+            </a> 
           </motion.button>
         </div>
       </div>

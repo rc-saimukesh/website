@@ -13,7 +13,7 @@ Integrate tools like CRMs, email systems, and internal databases.
 Optimize business processes to save time and reduce errors.`,
     src: "/ai-workflow.png",
     url: "#",
-    color: "#2563EB",
+    color: "#144377",
   },
   {
     title: "Custom AI Agents",
@@ -22,7 +22,7 @@ Enable intelligent decision-making, lead generation, and customer interaction.
 Support NLP, predictive analytics, and recommendation engines.`,
     src: "/custom-ai.jpg",
     url: "#",
-    color: "#8B5CF6",
+    color: "#5d42a4",
   },
   {
     title: "Web Development",
@@ -31,7 +31,7 @@ Create dashboards, portals, and internal tools.
 Full-stack development from frontend to backend to support AI functionalities.`,
     src: "/web-dev.jpg",
     url: "#",
-    color: "#14B8A6",
+    color: "#129e8f",
   },
 ];
 
@@ -51,7 +51,7 @@ const Card = ({ service, index }) => {
   return (
     <div
       ref={ref}
-      className="h-screen flex items-center justify-center sticky top-0 z-20"
+      className="h-screen flex items-center justify-center sticky top-0 z-20" id="Services"
     >
       <motion.div
         className="relative w-[90%] md:w-[900px] h-[500px] rounded-3xl shadow-xl p-10 flex flex-col md:flex-row text-white"
@@ -59,10 +59,10 @@ const Card = ({ service, index }) => {
       >
         {/* Description */}
         <div className="md:w-2/5 flex flex-col justify-center gap-4 mb-6 md:mb-0">
-          <h2 className="text-3xl font-bold text-center md:text-left">{service.title}</h2>
-          <p className="text-sm whitespace-pre-line">{service.description}</p>
+          <h2 className="text-4xl font-bold text-center md:text-left">{service.title}</h2>
+          <p className="text-md whitespace-pre-line pr-4">{service.description}</p>
           <a href={service.url} target="_blank" className="mt-2 flex items-center gap-2">
-            <span className="underline text-sm">See more</span>
+            <span className="underline text-md">Contact Us</span>
             <img src="/arrow.png" alt="arrow" className="w-5 h-3 object-contain" />
           </a>
         </div>

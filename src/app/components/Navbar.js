@@ -22,16 +22,15 @@ export default function Navbar() {
             </a> 
         </li>
         <li className="cursor-pointer hover:text-green-700 transition-colors">
-          Services
-        </li>
-        <li className="cursor-pointer hover:text-green-700 transition-colors">
-          Contact Us
+          <a href="#Services">Services
+            </a> 
         </li>
       </ul>
 
       {/* Button */}
-      <button className="ml-4 bg-[#14B8A6] text-white px-4 py-2 rounded-full font-semibold hover:bg-teal-800 transition">
-        Book a Demo
+      <button className=" bg-[#14B8A6] text-white px-4 py-2 rounded-full font-semibold hover:bg-teal-800 transition">
+        <a href="#Contact">Book a Demo
+            </a> 
       </button>
     </motion.nav>
   );
